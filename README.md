@@ -41,8 +41,11 @@ Rocky Linux es una de mis distribuciones favoritas.
 **Desarrollo y scripting**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-2F5735?style=flat-square&logo=gnubash&logoColor=white) ![Zsh](https://img.shields.io/badge/Zsh-7B2D26?style=flat-square&logo=zsh&logoColor=white) ![AWS Chalice](https://img.shields.io/badge/AWS%20Chalice-9C4B00?style=flat-square)
 
-**Agentes de IA y prototipos**  
-![Kiro](https://img.shields.io/badge/Kiro-6543D9?style=flat-square) ![Kiro Crew](https://img.shields.io/badge/Kiro%20Crew-5038B5?style=flat-square) ![Cursor](https://img.shields.io/badge/Cursor-292929?style=flat-square) ![LibreYOLO](https://img.shields.io/badge/LibreYOLO-006A65?style=flat-square)
+**IA para desarrollo**  
+![Cursor](https://img.shields.io/badge/Cursor-292929?style=flat-square&logo=cursor&logoColor=white) ![OpenDev](https://img.shields.io/badge/OpenDev-475569?style=flat-square) ![ChatGPT](https://img.shields.io/badge/ChatGPT-10735C?style=flat-square) ![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-181818?style=flat-square) ![Kiro](https://img.shields.io/badge/Kiro-6543D9?style=flat-square)
+
+**Agentes y visión por computador**  
+![Kiro Crew](https://img.shields.io/badge/Kiro_Crew-5038B5?style=flat-square) ![Gemini API](https://img.shields.io/badge/Gemini_API-315BC7?style=flat-square&logo=googlegemini&logoColor=white) ![LibreYOLO](https://img.shields.io/badge/LibreYOLO-006A65?style=flat-square)
 
 [![Shell syntax](https://github.com/yoplait/dev-workstation/actions/workflows/shell-syntax.yml/badge.svg?branch=main)](https://github.com/yoplait/dev-workstation/actions/workflows/shell-syntax.yml)
 
