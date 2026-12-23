@@ -2,7 +2,7 @@
 
 **DevOps · Cloud · Automatización · Agentes de IA**
 
-Me gusta convertir tareas repetitivas en herramientas que otros puedan ejecutar y mantener. Aquí comparto proyectos de infraestructura, entornos de desarrollo y experimentos con agentes de IA.
+Construyo herramientas para preparar entornos de desarrollo, automatizar infraestructura y probar agentes de IA. Ahora trabajo en [BooHood](https://github.com/yoplait/boohood) y en el bootstrap de [dev-workstation](https://github.com/yoplait/dev-workstation).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/perezpardojc/)
 [![DEV Community](https://img.shields.io/badge/DEV_Community-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/perezpardojc)
@@ -15,7 +15,14 @@ Me gusta convertir tareas repetitivas en herramientas que otros puedan ejecutar 
 | [**BooHood Event Crew**](https://github.com/yoplait/boohood-crew) | App para Kiro Crew en la que seis agentes de IA colaboran para planificar una celebración vecinal. |
 | [**dev-workstation**](https://github.com/yoplait/dev-workstation) | Bootstrap de Ubuntu para DevOps con Zsh, OpenTofu, herramientas de Kubernetes y releases desde tags. [Releases](https://github.com/yoplait/dev-workstation/releases) · [Changelog](https://github.com/yoplait/dev-workstation/blob/main/CHANGELOG.md) |
 
-## Herramientas
+## Laboratorios y herramientas
+
+- [**AWS Chalice DevSecOps & Observability Lab**](https://github.com/yoplait/api-chalice-observability-ai) · API REST reproducible en local con pruebas, SonarQube, Prometheus y Grafana.
+- [**Kubernetes en tres máquinas virtuales**](https://github.com/yoplait/Dev_Environment_K8s_3vms) · Laboratorio de Docker y Kubernetes con Vagrant y Ansible.
+- [**Cursor Madrid Hackathon #3**](https://github.com/yoplait/cursor-madrid-hack3) · Proyecto de equipo para el track LibreYOLO, con código de inferencia, API e interfaz.
+- [**checkDeps**](https://github.com/fareso/checkDeps) · CLI pública de `fareso` que consulta OSV para detectar vulnerabilidades conocidas en las dependencias de un proyecto.
+
+## Stack
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
