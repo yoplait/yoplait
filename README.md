@@ -4,9 +4,6 @@
 
 Construyo herramientas para preparar entornos de desarrollo, automatizar infraestructura y probar agentes de IA. Ahora trabajo en [BooHood](https://github.com/yoplait/boohood) y en el bootstrap de [dev-workstation](https://github.com/yoplait/dev-workstation).
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/perezpardojc/)
-[![DEV Community](https://img.shields.io/badge/DEV_Community-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/perezpardojc)
-
 ## Proyectos destacados
 
 | Proyecto | Qué encontrarás |
@@ -24,17 +21,32 @@ Construyo herramientas para preparar entornos de desarrollo, automatizar infraes
 
 ## Stack
 
-| Área | Herramientas |
-| --- | --- |
-| **Cloud e infraestructura como código** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=flat-square&logo=opentofu&logoColor=black) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white) |
-| **Contenedores y plataformas** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white) |
-| **CI/CD y calidad** | GitHub Actions, SonarQube, pytest, ShellCheck |
-| **Observabilidad** | Prometheus, Grafana, Blackbox Exporter |
-| **Desarrollo y scripting** | Python, TypeScript, Bash, Zsh, AWS Chalice |
-| **Agentes de IA y prototipos** | Kiro, Kiro Crew, Cursor, LibreYOLO |
+**Cloud e infraestructura**  
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=flat-square&logo=opentofu&logoColor=black) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white) ![Vagrant](https://img.shields.io/badge/Vagrant-1868F2?style=flat-square&logo=vagrant&logoColor=white)
+
+**Contenedores y Linux**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+
+**CI/CD y calidad**  
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2671E5?style=flat-square&logo=githubactions&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-235A97?style=flat-square&logo=pytest&logoColor=white) ![ShellCheck](https://img.shields.io/badge/ShellCheck-34495E?style=flat-square)
+
+**Observabilidad**  
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-B75200?style=flat-square&logo=grafana&logoColor=white) ![Blackbox Exporter](https://img.shields.io/badge/Blackbox%20Exporter-A83A18?style=flat-square&logo=prometheus&logoColor=white)
+
+**Desarrollo y scripting**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-2F5735?style=flat-square&logo=gnubash&logoColor=white) ![Zsh](https://img.shields.io/badge/Zsh-7B2D26?style=flat-square&logo=zsh&logoColor=white) ![AWS Chalice](https://img.shields.io/badge/AWS%20Chalice-9C4B00?style=flat-square)
+
+**Agentes de IA y prototipos**  
+![Kiro](https://img.shields.io/badge/Kiro-6543D9?style=flat-square) ![Kiro Crew](https://img.shields.io/badge/Kiro%20Crew-5038B5?style=flat-square) ![Cursor](https://img.shields.io/badge/Cursor-292929?style=flat-square) ![LibreYOLO](https://img.shields.io/badge/LibreYOLO-006A65?style=flat-square)
 
 [![Shell syntax](https://github.com/yoplait/dev-workstation/actions/workflows/shell-syntax.yml/badge.svg?branch=main)](https://github.com/yoplait/dev-workstation/actions/workflows/shell-syntax.yml)
 
 ## Escribo sobre
 
 - [From vibe coding to spec-driven engineering: how we built BooHood with Kiro](https://dev.to/perezpardojc/from-vibe-coding-to-spec-driven-engineering-how-we-built-boohood-with-kiro-5hjp)
+
+## Let’s Connect!
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/perezpardojc/)
+[![DEV Community](https://img.shields.io/badge/DEV_Community-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/perezpardojc)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/yoplait)
