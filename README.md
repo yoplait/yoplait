@@ -24,10 +24,15 @@ Construyo herramientas para preparar entornos de desarrollo, automatizar infraes
 
 ## Stack
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=flat-square&logo=opentofu&logoColor=black)
+| Área | Herramientas |
+| --- | --- |
+| **Cloud e infraestructura como código** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=flat-square&logo=opentofu&logoColor=black) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white) |
+| **Contenedores y plataformas** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white) |
+| **CI/CD y calidad** | GitHub Actions, SonarQube, pytest, ShellCheck |
+| **Observabilidad** | Prometheus, Grafana, Blackbox Exporter |
+| **Desarrollo y scripting** | Python, TypeScript, Bash, Zsh, AWS Chalice |
+| **Agentes de IA y prototipos** | Kiro, Kiro Crew, Cursor, LibreYOLO |
+
 [![Shell syntax](https://github.com/yoplait/dev-workstation/actions/workflows/shell-syntax.yml/badge.svg?branch=main)](https://github.com/yoplait/dev-workstation/actions/workflows/shell-syntax.yml)
 
 ## Escribo sobre
