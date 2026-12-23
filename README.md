@@ -24,8 +24,13 @@ Construyo herramientas para preparar entornos de desarrollo, automatizar infraes
 **Cloud e infraestructura**  
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=flat-square&logo=opentofu&logoColor=black) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white) ![Vagrant](https://img.shields.io/badge/Vagrant-1868F2?style=flat-square&logo=vagrant&logoColor=white)
 
-**Contenedores y Linux**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+**Distribuciones Linux**  
+![Rocky Linux](https://img.shields.io/badge/Rocky_Linux-106D56?style=flat-square&logo=rockylinux&logoColor=white) ![Red Hat Enterprise Linux](https://img.shields.io/badge/Red_Hat_Enterprise_Linux-CC0000?style=flat-square&logo=redhat&logoColor=white) ![Fedora](https://img.shields.io/badge/Fedora-294172?style=flat-square&logo=fedora&logoColor=white) ![CentOS](https://img.shields.io/badge/CentOS-932279?style=flat-square&logo=centos&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+
+Rocky Linux es una de mis distribuciones favoritas.
+
+**Contenedores y orquestación**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
 
 **CI/CD y calidad**  
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2671E5?style=flat-square&logo=githubactions&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-235A97?style=flat-square&logo=pytest&logoColor=white) ![ShellCheck](https://img.shields.io/badge/ShellCheck-34495E?style=flat-square)
