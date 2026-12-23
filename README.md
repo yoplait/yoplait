@@ -2,7 +2,15 @@
 
 **DevOps · Cloud · Automatización · Agentes de IA**
 
-Construyo herramientas para preparar entornos de desarrollo, automatizar infraestructura y probar agentes de IA. Ahora trabajo en [BooHood](https://github.com/yoplait/boohood) y en el bootstrap de [dev-workstation](https://github.com/yoplait/dev-workstation).
+Me gusta automatizar lo que toca repetir, desde preparar una estación Linux hasta publicar una release con su changelog. Trabajo con infraestructura cloud, contenedores y observabilidad, y uso proyectos pequeños para probar ideas de principio a fin.
+
+Fuera del teclado me interesan el cine, la música, el arte y el mundo del motor. También me gusta viajar y aprender cosas nuevas.
+
+## En qué estoy trabajando
+
+- **Entornos de desarrollo reproducibles.** En [dev-workstation](https://github.com/yoplait/dev-workstation) automatizo la configuración de Ubuntu y las herramientas del día a día para trabajar con infraestructura y Kubernetes.
+- **IA aplicada al desarrollo.** Con [BooHood](https://github.com/yoplait/boohood) llevé una idea de hackathon desde la especificación hasta una app y una demo. En [BooHood Event Crew](https://github.com/yoplait/boohood-crew) exploro cómo se coordinan varios agentes con tareas distintas.
+- **Observabilidad práctica.** En el [laboratorio de AWS Chalice](https://github.com/yoplait/api-chalice-observability-ai) junto una API, dashboards y tráfico sintético para observar qué pasa durante un fallo y cómo se recupera el servicio.
 
 ## Proyectos destacados
 
