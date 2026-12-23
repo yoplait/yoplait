@@ -1,9 +1,28 @@
-## Dev workstation
+# Juan Carlos Pérez
 
-Ubuntu workstation bootstrap for DevOps.
+**DevOps · Cloud · Automatización · Agentes de IA**
 
+Me gusta convertir tareas repetitivas en herramientas que otros puedan ejecutar y mantener. Aquí comparto proyectos de infraestructura, entornos de desarrollo y experimentos con agentes de IA.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/perezpardojc/)
+[![DEV Community](https://img.shields.io/badge/DEV_Community-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/perezpardojc)
+
+## Proyectos destacados
+
+| Proyecto | Qué encontrarás |
+| --- | --- |
+| [**BooHood**](https://github.com/yoplait/boohood) | App móvil para organizar Halloween en el vecindario, creada para Kiroween 2026. [App](https://boohood.app) · [Vídeo](https://youtu.be/dyiEdwDXEoA) |
+| [**BooHood Event Crew**](https://github.com/yoplait/boohood-crew) | App para Kiro Crew en la que seis agentes de IA colaboran para planificar una celebración vecinal. |
+| [**dev-workstation**](https://github.com/yoplait/dev-workstation) | Bootstrap de Ubuntu para DevOps con Zsh, OpenTofu, herramientas de Kubernetes y releases desde tags. [Releases](https://github.com/yoplait/dev-workstation/releases) · [Changelog](https://github.com/yoplait/dev-workstation/blob/main/CHANGELOG.md) |
+
+## Herramientas
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=flat-square&logo=opentofu&logoColor=black)
 [![Shell syntax](https://github.com/yoplait/dev-workstation/actions/workflows/shell-syntax.yml/badge.svg?branch=main)](https://github.com/yoplait/dev-workstation/actions/workflows/shell-syntax.yml)
-[![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white)](https://github.com/yoplait/dev-workstation#install)
-[![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?logo=opentofu&logoColor=black)](https://github.com/yoplait/dev-workstation#verify-the-installation)
 
-[View dev-workstation](https://github.com/yoplait/dev-workstation)
+## Escribo sobre
+
+- [From vibe coding to spec-driven engineering: how we built BooHood with Kiro](https://dev.to/perezpardojc/from-vibe-coding-to-spec-driven-engineering-how-we-built-boohood-with-kiro-5hjp)
