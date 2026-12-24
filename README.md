@@ -75,8 +75,10 @@ Away from work, I enjoy film, music, art, motorsport, and travel.
 
 ## Let’s Connect!
 
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:perezpardojc@gmail.com)
+[![Website](https://img.shields.io/badge/perezpardojc.com-12324A?style=flat-square)](https://perezpardojc.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/perezpardojc/)
 [![DEV Community](https://img.shields.io/badge/DEV_Community-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/perezpardojc)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/yoplait)
 
-[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/perezpadojc)
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/perezpardojc)
